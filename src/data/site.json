@@ -1,0 +1,260 @@
+{
+  "brand": {
+    "name": "Shree Swami",
+    "subtitle": "Healthy Salads",
+    "fullName": "Shree Swami — Healthy Salads",
+    "whatsapp": "919372831729",
+    "whatsappDisplay": "9372831729",
+    "area": "Pune & PCMC",
+    "zomatoName": "Shree Swami — Healthy Salads",
+    "headline": "Say goodbye to lunch worries",
+    "subheadline": "The Smart Lunch 5-Day Healthy Bowl Plan: generous {grams}g meal bowls, freshly prepared daily and delivered to your home or office across Pune & PCMC.",
+    "motto": "Taste first. Love it. Then decide.",
+    "description": "100% pure veg {grams}g salad bowls with homemade dressings, delivered fresh Mon–Fri across Pune & PCMC. 5-day plan {from}.",
+    "heroImage": "/images/sprouts-bowl.jpg"
+  },
+  "plan": {
+    "name": "The Smart Lunch — 5-Day Plan",
+    "schedule": "Mon–Fri",
+    "from": 649,
+    "perMeal": 129,
+    "grams": 350,
+    "priceNote": "Starting price. Delivery charges depend on your location and are confirmed on WhatsApp before you pay."
+  },
+  "kitchen": {
+    "lat": 18.5204,
+    "lng": 73.8567,
+    "label": "Our kitchen (replace with real coordinates)"
+  },
+  "bowls": [
+    {
+      "id": "veggie",
+      "name": "Veggie Bowl",
+      "day": "Mon",
+      "inPlan": true,
+      "onZomato": true,
+      "tag": "Light and high fiber",
+      "color": "#5DB278",
+      "image": "/images/veggie-bowl.jpg",
+      "ingredients": [
+        "Lettuce",
+        "Cucumber",
+        "Tomato",
+        "Carrot",
+        "Red bell pepper",
+        "Sweet corn",
+        "Tossed seeds",
+        "Homemade hung curd dressing"
+      ],
+      "description": "Crisp lettuce, cucumber, tomato, carrot, red bell pepper & sweet corn, topped with mixed seeds and tossed in our creamy homemade hung curd dressing. Fresh, crunchy, tangy and spicy a delicious and satisfying vegetarian meal Bowl.."
+    },
+    {
+      "id": "mexican-bean-corn",
+      "name": "Mexican Bean & Corn",
+      "day": "Tue",
+      "inPlan": true,
+      "onZomato": false,
+      "tag": "Fiber and plant protein",
+      "color": "#8F1D24",
+      "image": "/images/mexican-bowl.png",
+      "ingredients": [
+        "Rajma",
+        "Sweet corn",
+        "Lettuce",
+        "Bell peppers",
+        "Homemade Salsa",
+        "Homemade dressing"
+      ],
+      "description": "A vibrant and hearty vegetarian meal bowl packed with protein-rich rajma, sweet corn, crisp lettuce, crunchy bell peppers, brought together with our homemade Salsa and dressing . Fresh, tangy, mildly spiced, and loaded with fiber and plant protein in every satisfying bite."
+    },
+    {
+      "id": "sprouts-power",
+      "name": "Sprouts Power Bowl",
+      "day": "Wed",
+      "inPlan": true,
+      "onZomato": true,
+      "tag": "Clean energy and crunch",
+      "color": "#A7B98B",
+      "image": "/images/sprouts-bowl.jpg",
+      "ingredients": [
+        "Moong, matki & chole sprouts",
+        "Cucumber",
+        "Tomatoes",
+        "Corn",
+        "Pomegranate",
+        "Black pepper & lemon",
+        "Homemade low-fat mint mayonnaise dressing"
+      ],
+      "description": "A fitness-first high-protein salad packed with freshly sprouted and slightly boiled Moong, Matki, and Chole. Added crunchy cucumber, tomatoes,corn, pomegranate and pinch of black pepper and lemon for the ultimate nutrient boost. Brought together with our own creamy, refreshing Homemade low-fat mint mayonnaise dressing. Clean eating made delicious!."
+    },
+    {
+      "id": "paneer-power",
+      "name": "Paneer Power Bowl",
+      "day": "Thu",
+      "inPlan": true,
+      "onZomato": true,
+      "tag": "Rich veg protein",
+      "color": "#E3BE6F",
+      "image": "/images/paneer-bowl.jpg",
+      "ingredients": [
+        "Soft paneer",
+        "Lettuce",
+        "Cucumber",
+        "Tomato",
+        "Carrot",
+        "Red bell pepper",
+        "Sweet corn",
+        "Seeds",
+        "Creamy Chipotle dressing"
+      ],
+      "description": "Soft paneer with crisp lettuce, cucumber, tomato, carrot, red bell pepper & sweet corn, topped with seeds and our signature creamy Chipotle dressing. Smoky, creamy, mildly spicy and perfectly satisfying."
+    },
+    {
+      "id": "greek-feta",
+      "name": "Greek Style Feta",
+      "day": "Fri",
+      "inPlan": true,
+      "onZomato": true,
+      "tag": "Creamy and refreshing",
+      "color": "#8338EC",
+      "image": "/images/greek-feta.jpg",
+      "ingredients": [
+        "Feta cheese",
+        "Tomatoes",
+        "Cucumbers",
+        "Green peppers",
+        "Red onions",
+        "Black olives",
+        "Extra virgin olive oil & oregano dressing"
+      ],
+      "description": "Experience the true taste of the Greek! Our Authentic, Greek style salad is loaded with premium feta cheese chunks, juicy tomatoes, crisp cucumbers, crunchy green peppers, and red onions. Topped with sliced black and finished with a classic extra virgin olive oil and oregano dressing."
+    },
+    {
+      "id": "soya-peri-peri",
+      "name": "Creamy Soya Peri Peri",
+      "day": null,
+      "inPlan": false,
+      "onZomato": true,
+      "tag": "High protein, spicy kick",
+      "color": "#D95D39",
+      "image": "/images/soya-peri-peri.jpg",
+      "ingredients": [
+        "Pan-tossed soya chunks",
+        "Lettuce",
+        "Cucumber",
+        "Tomato",
+        "Carrot",
+        "Red bell pepper",
+        "Sweet corn",
+        "Mixed seeds",
+        "Creamy homemade peri-peri sauce"
+      ],
+      "description": "A fresh and protein-rich vegetarian meal bowl featuring pan-tossed soya chunks coated in our creamy homemade peri-peri sauce. Paired with crisp lettuce, cucumber, tomato, carrot, red bell pepper and sweet corn, then finished with mixed seeds for an extra crunch. A delicious combination of creamy, mildly spicy, smoky and satisfying flavours in every bite."
+    }
+  ],
+  "heroSlides": [
+  { "bowl": "sprouts-bowl", "image": "/images/sprouts-bowl.jpg", "title": "Triple Sprouts Bowl", "caption": "Total 3 sprouts in every bite,along with fresh veggies ,pomogranate and Mint dressing." },
+  { "bowl": "paneer-power", "image": "/images/paneer-bowl.jpg", "title": "Paneer Power Bowl", "caption": "Soft paneer over greens, peppers and roasted seeds." },
+  { "bowl": "greek-feta", "image": "/images/greek-feta.jpg", "title": "Greek Style Feta", "caption": "Crisp cucumber, olives and feta with a herb dressing." }
+   ]  ,
+  "steps": [
+    {
+      "title": "Choose your plan and area",
+      "desc": "Pick the 5-day plan or ask for a trial bowl, then search your address on the map."
+    },
+    {
+      "title": "Get your delivery quote",
+      "desc": "Send the pre-filled WhatsApp message. We reply with the exact delivery charge for your location."
+    },
+    {
+      "title": "Eat fresh Mon–Fri",
+      "desc": "Bowls arrive sealed, with dressing packed separately so greens stay crisp."
+    }
+  ],
+  "weDo": [
+    "Prepare every bowl fresh each day, chopped and packed right before dispatch",
+    "Make dressings at home and pack them separately",
+    "Use premium oils and fresh vegetables",
+    "Serve a full {grams}g bowl built to replace a heavy office lunch",
+    "Seal every order for the Pune & PCMC commute"
+  ],
+  "weDont": [
+    "Sell overnight pre-cut salads",
+    "Use store-bought dressings with preservatives or excess sugar",
+    "Serve small side-salad portions",
+    "Load bowls with heavy gravies"
+  ],
+  "delivery": {
+    "localities": [
+      "Kothrud",
+      "Baner",
+      "Aundh",
+      "Hinjewadi",
+      "Wakad",
+      "Viman Nagar",
+      "Kharadi",
+      "Koregaon Park",
+      "Pimpri",
+      "Chinchwad",
+      "Pimple Saudagar",
+      "Shivajinagar",
+      "Sinhagad Road",
+      "Hadapsar"
+    ],
+    "plans": [
+      {
+        "id": "plan",
+        "title": "5-day plan, {from}",
+        "subtitle": "Mon–Fri, {grams}g bowls"
+      },
+      {
+        "id": "trial",
+        "title": "Trial or single bowl",
+        "subtitle": "Taste first, then decide"
+      }
+    ],
+    "addressTypes": [
+      "Office",
+      "Home"
+    ],
+    "startDays": [
+      "Coming Monday",
+      "Next working day"
+    ],
+    "slots": [
+      "12:00 – 1:00 PM",
+      "1:00 – 2:00 PM"
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How is delivery charged?",
+      "a": "The plan is {from} for five {grams}g bowls. Delivery depends on your location in Pune or PCMC. Share your pin through the order builder and we confirm the exact charge before you pay."
+    },
+    {
+      "q": "Why is the Mexican Bean & Corn bowl not on Zomato?",
+      "a": "It is a perk for direct 5-day plan customers and is only served through the plan."
+    },
+    {
+      "q": "How do I order the Creamy Soya Peri Peri bowl?",
+      "a": "It is currently available only on Zomato. Search for “{zomato}” there."
+    },
+    {
+      "q": "Will the salad stay crisp?",
+      "a": "Yes. Bowls travel in sealed packaging and dressings come in separate cups, so you toss it when you eat."
+    },
+    {
+      "q": "Is {grams}g enough for lunch?",
+      "a": "Each bowl is a full meal with fiber and protein from paneer, sprouts, rajma or feta."
+    }
+  ],
+  "marquee": [
+    "Freshly prepared daily",
+    "{grams}g big meal bowl",
+    "Homemade dressings",
+    "Pure veg, no preservatives",
+    "Premium oils,seeds and fresh veggies",
+    "Plan {from}",
+    "Delivered across Pune & PCMC"
+  ]
+}

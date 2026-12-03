@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* THEME TOKENS (space-separated RGB so Tailwind opacity works) */
+:root {
+  --cream: 250 246 238;
+  --forest: 19 58 38;
+  --leaf: 37 109 70;
+  --mint: 239 244 236;
+  --saffron: 229 169 59;
+  --chili: 217 93 57;
+  --ink: 26 29 26;
+  --line: 229 223 211;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { @apply bg-cream font-body text-ink antialiased; }
+h1, h2, h3 { @apply font-display text-forest; }
+:focus-visible { outline: 3px solid rgb(var(--saffron)); outline-offset: 2px; }
+
+@layer components {
+  .container-x { @apply mx-auto w-full max-w-6xl px-4 sm:px-6; }
+  .section { @apply py-16 sm:py-24; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 text-sm font-bold transition active:scale-[0.98]; }
+  .btn-primary { @apply btn bg-chili text-white hover:bg-chili/90; }
+  .btn-dark { @apply btn bg-forest text-cream hover:bg-leaf; }
+  .btn-ghost { @apply btn border border-line bg-white text-forest hover:bg-mint; }
+  .chip { @apply rounded-full border border-line bg-white px-3.5 py-2 text-xs font-semibold transition hover:border-leaf; }
+  .chip-on { @apply border-forest bg-forest text-cream hover:border-forest; }
+  .card { @apply rounded-3xl border border-line bg-white; }
+}
+
+/* One deliberate motion: a slow drift on the hero bowl. Disabled for reduced-motion users. */
+@keyframes drift { 0%,100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-10px) rotate(3deg); } }
+.drift { animation: drift 7s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .drift { animation: none; } html { scroll-behavior: auto; } }
+
+dialog::backdrop { background: rgb(var(--forest) / 0.7); backdrop-filter: blur(3px); }
+
+.hero-mesh {
+  background-color: rgb(var(--mint));
+  background-image:
+    radial-gradient(circle at 85% 15%, rgb(var(--saffron) / .28), transparent 45%),
+    radial-gradient(circle at 10% 90%, rgb(var(--leaf) / .16), transparent 45%);
+}
+@keyframes slide { to { transform: translateX(-50%); } }
+.marquee-track { animation: slide 36s linear infinite; }
+.marquee:hover .marquee-track { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .marquee-track { animation: none; } }
